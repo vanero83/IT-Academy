@@ -45,6 +45,7 @@ La investigación tiene un carácter exploratorio y reconoce las limitaciones de
 | Artículo de investigación | Desarrollo de la metodología, análisis, resultados y conclusiones. |
 | Presentación | Storytelling visual de la investigación y sus principales hallazgos. |
 | Methodología | Fichas explicativas de los datasets, fuentes, diccionarios de variables, fórmulas y decisiones metodológicas. |
+| Power BI | Informe Power BI con visualizaciones y documentación DAX. |
 | Diseño | Paleta cromática, tipografías y criterios de diseño utilizados en el proyecto. |
 
 ## Sobre el proyecto
