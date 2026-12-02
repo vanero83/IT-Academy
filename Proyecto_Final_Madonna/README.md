@@ -12,7 +12,7 @@ Como complemento a la investigación, he desarrollado una aplicación interactiv
 
 Una manera sencilla y visual de descubrir qué dicen los datos sobre cada canción.
 
-**[Acceder a Madonna Song Explorer](./App/index.html)**
+**[Acceder a Madonna Song Explorer](./App/Explorador_Madonna.html)**
 
 ## Objetivos de la investigación
 
