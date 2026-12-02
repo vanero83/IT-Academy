@@ -6,6 +6,14 @@ Madonna ha construido una carrera marcada por la reinvención, la controversia y
 
 Este proyecto analiza 87 singles oficiales publicados a lo largo de cinco décadas, utilizando técnicas de análisis de datos y procesamiento del lenguaje natural (NLP) para explorar su evolución lingüística, temática y emocional, así como su relación con el rendimiento histórico y la popularidad acumulada.
 
+## 🎵 Madonna Song Explorer
+
+Como complemento a la investigación, he desarrollado una aplicación interactiva que permite explorar los 87 singles analizados y consultar individualmente una selección de las variables del proyecto.
+
+Una manera sencilla y visual de descubrir qué dicen los datos sobre cada canción.
+
+**[Acceder a Madonna Song Explorer](./App/index.html)**
+
 ## Objetivos de la investigación
 
 - Analizar la evolución de las características lingüísticas de las letras.
@@ -44,7 +52,8 @@ La investigación tiene un carácter exploratorio y reconoce las limitaciones de
 |---|---|
 | Artículo de investigación | Desarrollo de la metodología, análisis, resultados y conclusiones. |
 | Presentación | Storytelling visual de la investigación y sus principales hallazgos. |
-| Methodología | Fichas explicativas de los datasets, fuentes, diccionarios de variables, fórmulas y decisiones metodológicas. |
+| Madonna Song Explorer | Aplicación interactiva para explorar los datos de las canciones. |
+| Metodología | Fichas explicativas de los datasets, fuentes, diccionarios de variables, fórmulas y decisiones metodológicas. |
 | Power BI | Informe Power BI con visualizaciones y documentación DAX. |
 | Diseño | Paleta cromática, tipografías y criterios de diseño utilizados en el proyecto. |
 
