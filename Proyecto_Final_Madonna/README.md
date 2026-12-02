@@ -12,7 +12,7 @@ Como complemento a la investigación, he desarrollado una aplicación interactiv
 
 Una manera sencilla y visual de descubrir qué dicen los datos sobre cada canción.
 
-**[Acceder al Explorador de Canciones](https://vanero83.github.io/IT-Academy/Proyecto_Final_Madonna/App/Explorador_Madonna.html)**
+**[Acceder al Explorador de Canciones](https://vanero83.github.io/IT-Academy/Proyecto_Final_Madonna/Explorador_Madonna.html)**
 
 ## Objetivos de la investigación
 
